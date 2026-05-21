@@ -1,0 +1,51 @@
+# 🌦️ Weather App
+
+A modern and responsive Weather Application built using **HTML, CSS, and JavaScript** that fetches real-time weather data using the **OpenWeatherMap API**.
+
+🚀 Features
+
+✅ Search weather by city name  
+✅ Real-time temperature updates  
+✅ Humidity information  
+✅ Wind speed details  
+✅ Feels like temperature  
+✅ Visibility information  
+✅ Dynamic weather icons  
+✅ Modern UI design  
+✅ Responsive layout  
+✅ Blurred background effect  
+
+# 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- OpenWeatherMap API
+- Font Awesome Icons
+
+# 📸 Preview
+
+Modern Weather App UI with:
+- Weather cards
+- Search functionality
+- Responsive design
+
+🌐 API Used
+
+OpenWeatherMap API:
+https://openweathermap.org/api
+
+
+# 🔑 API Setup
+
+1. Visit OpenWeatherMap:
+https://openweathermap.org/api
+
+2. Create a free account
+
+3. Generate your API key
+
+4. Replace:
+
+```javascript
+const apiKey = "YOUR_API_KEY";
