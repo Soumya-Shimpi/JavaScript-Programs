@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Weather App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" alt="">
+            <h1>Weather App</h1>
+        </div>
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+
+        <div class="input-box">
+            <i class="fa-solid fa-location-dot"></i>
+
+            <input type="text"
+            id="cityInput"
+            placeholder="Enter city name">
+        </div>
+
+        <button onclick="getWeather()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search
+        </button>
+
+    </div>
+
+    <!-- Weather Card -->
+    <div class="weather-card">
+
+        <!-- Left -->
+        <div class="left">
+
+            <img id="weatherIcon"
+            src="https://cdn-icons-png.flaticon.com/512/869/869869.png">
+
+            <h1 id="temp">32°C</h1>
+
+            <h2 id="condition">Sunny</h2>
+
+            <p id="city">Solapur, IN</p>
+
+        </div>
+
+        <!-- Right -->
+        <div class="right">
+
+            <div class="info">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Humidity</span>
+                <p id="humidity">52%</p>
+            </div>
+
+            <div class="info">
+                <i class="fa-solid fa-wind"></i>
+                <span>Wind Speed</span>
+                <p id="wind">12 km/h</p>
+            </div>
+
+            <div class="info">
+                <i class="fa-solid fa-temperature-half"></i>
+                <span>Feels Like</span>
+                <p id="feels">34°C</p>
+            </div>
+
+            <div class="info">
+                <i class="fa-solid fa-eye"></i>
+                <span>Visibility</span>
+                <p id="visibility">10 km</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="scripts.js"></script>
+
+</body>
+</html>
